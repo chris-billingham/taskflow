@@ -12,7 +12,7 @@ x-logging: &default-logging
 
 services:
   traefik:
-    image: traefik:v3.7
+    image: traefik:v3.8
     restart: unless-stopped
     logging: *default-logging
     command:
